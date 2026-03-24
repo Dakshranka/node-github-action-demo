@@ -33,7 +33,6 @@ jobs:
           images: ${{ secrets.DOCKERHUB_USERNAME }}/node-githubaction-lab
           tags: |
             type=raw,value=latest
-            type=sha
 
       - name: Build and push Docker image
         uses: docker/build-push-action@v6
